@@ -1,0 +1,6 @@
+namespace Osysharp.Site.Looks;
+
+/// A few words about the place, under its name in the footer.
+[Block("About us")]
+public abstract component FooterWords(
+    [Label("Words"), MaxLength(400), Sample("Coffee roasted every Tuesday, and wine we have tasted before we sell it.")] string words);

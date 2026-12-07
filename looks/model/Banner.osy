@@ -1,0 +1,10 @@
+namespace Osysharp.Site.Looks;
+
+/// A strip across the page — a sale, opening hours over the holidays, a cut-off. Give it dates on the desk and it shows
+/// only between them.
+[Block("Banner")]
+public abstract component Banner(
+    [Label("What it says"), MaxLength(140), Sample("Free delivery this week")] string words,
+    [Label("Link"), MaxLength(40)] string more = "",
+    [Label("The link goes to")] PageLink link = "/",
+    [Label("Ground")] Color ground = Colors.Primary);

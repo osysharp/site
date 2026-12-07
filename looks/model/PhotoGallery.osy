@@ -1,0 +1,10 @@
+namespace Osysharp.Site.Looks;
+
+/// Up to four photographs side by side, with a heading — a room, a season, a finished piece of work.
+[Block("Gallery")]
+public abstract component PhotoGallery(
+    [Label("Heading"), MaxLength(80), Sample("This season")] string title = "",
+    [Label("First photograph")] Picture first = "",
+    [Label("Second photograph")] Picture second = "",
+    [Label("Third photograph")] Picture third = "",
+    [Label("Fourth photograph")] Picture fourth = "");

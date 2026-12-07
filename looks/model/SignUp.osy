@@ -1,0 +1,8 @@
+namespace Osysharp.Site.Looks;
+
+/// The newsletter's sign-up, with the words the reader agrees to beside the button — exactly what is kept.
+[Block("Newsletter sign-up")]
+public abstract component SignUp(
+    [Label("Heading"), MaxLength(80)] string title = "The newsletter",
+    [Label("Words"), MaxLength(400)] string words = "What is new, once in a while. Every letter has a way out at the foot.",
+    [Label("Button"), MaxLength(30)] string button = "Sign up");

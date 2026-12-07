@@ -1,0 +1,11 @@
+namespace Osysharp.Site.Looks;
+
+using Osysharp.Ui;
+
+/// Where the place is — a street, a town, and a map if there is one.
+[Block("Address")]
+public abstract component Address(
+    [Label("Heading"), MaxLength(60)] string heading = "Find us",
+    [Label("Street"), MaxLength(120), Sample("Hornsgatan 12")] string street = "",
+    [Label("Postcode and town"), MaxLength(120), Sample("118 20 Stockholm")] string town = "",
+    [Label("A map"), Hint("A map's address, https://…; leave it empty for none.")] PageLink map = "");

@@ -1,0 +1,10 @@
+namespace Osysharp.Site.Looks;
+
+/// A photograph beside a heading and a few paragraphs — a story, a way of working, a new arrival.
+[Block("Picture with words")]
+public abstract component PictureWithWords(
+    [Label("Photograph")] Picture photo,
+    [Label("Heading"), MaxLength(80), Sample("How it is made")] string title,
+    [Label("Words"), MaxLength(1200)] Markdown words = "",
+    [Label("Photo on")] PhotoSide side = PhotoSide.Left,
+    [Label("Ground")] Color ground = Colors.Bg);

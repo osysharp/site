@@ -1,0 +1,7 @@
+namespace Osysharp.Site.Looks;
+
+/// Which side of a block its photograph is on.
+public enum PhotoSide {
+  [Label("Photo on the left")] Left,
+  [Label("Photo on the right")] Right,
+}

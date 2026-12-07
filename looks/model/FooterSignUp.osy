@@ -1,0 +1,8 @@
+namespace Osysharp.Site.Looks;
+
+/// The newsletter's sign-up, small enough for the footer — with the words the reader agrees to, exactly what is kept.
+[Block("Newsletter sign-up (footer)")]
+public abstract component FooterSignUp(
+    [Label("Heading"), MaxLength(60)] string heading = "The newsletter",
+    [Label("Words"), MaxLength(200)] string words = "What is new, once in a while.",
+    [Label("Button"), MaxLength(30)] string button = "Sign up");

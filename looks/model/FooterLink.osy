@@ -1,0 +1,7 @@
+namespace Osysharp.Site.Looks;
+
+/// One link in the footer — a page of the site, or an address outside it, marked as one.
+[Block("Footer link")]
+public abstract component FooterLink(
+    [Label("Words"), MaxLength(60), Sample("Visit the roastery")] string words,
+    [Label("Goes to")] PageLink link = "/");

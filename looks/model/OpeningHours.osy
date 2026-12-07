@@ -1,0 +1,9 @@
+namespace Osysharp.Site.Looks;
+
+using Osysharp.Ui;
+
+/// When the place is open, under a heading.
+[Block("Opening hours")]
+public abstract component OpeningHours(
+    [Label("Heading"), MaxLength(60)] string heading = "Opening hours",
+    [Label("Hours"), MaxLength(400), Hint("One line per day or days.")] Markdown hours = "Monday to Friday 8–18  \nSaturday 10–16  \nSunday closed");

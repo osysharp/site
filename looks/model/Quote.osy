@@ -1,0 +1,8 @@
+namespace Osysharp.Site.Looks;
+
+/// Something a customer said, large, with who said it.
+[Block("Quote")]
+public abstract component Quote(
+    [Label("What they said"), MaxLength(300), Sample("Exactly as good as the last one.")] string quote,
+    [Label("Who said it"), MaxLength(80), Sample("A customer")] string who = "",
+    [Label("Ground")] Color ground = Colors.Surface);

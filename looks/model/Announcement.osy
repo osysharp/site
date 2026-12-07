@@ -1,0 +1,11 @@
+namespace Osysharp.Site.Looks;
+
+using Osysharp.Ui;
+
+/// One line across the top of every page — free delivery, a cut-off before the holidays, a new collection. Give it
+/// dates on the desk and it comes and goes by itself.
+[Block("Announcement")]
+public abstract component Announcement(
+    [Label("What it says"), MaxLength(160), Sample("Free delivery on orders over 500 kr")] string words,
+    [Label("Link"), MaxLength(40), Hint("Leave it empty for no link.")] string more = "",
+    [Label("The link goes to")] PageLink link = "/");

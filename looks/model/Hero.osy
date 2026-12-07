@@ -1,0 +1,25 @@
+namespace Osysharp.Site.Looks;
+
+using Osysharp.Ui;
+
+// The general site contract. Each `abstract component` is a BLOCK TYPE: its parameters are the
+// fields staff fill in at the page desk, and each look draws it in its own design —
+//
+//     component AtelierHero(string title, Markdown words = "", Picture photo = "", string button = "Shop now",
+//                           PageLink link = "/", Color ground = Colors.Surface) : Hero { render { … } }
+//
+// — with exactly these parameters, checked like a class against an interface. A design that paints a `ground` sets
+// the words on it in `Colors.On(ground, <its ink on the default ground>)` — the ink the theme pairs with the colour staff
+// chose (`Violet` → `OnViolet`), so a dark ground never gets dark words. What staff arrange is stored as the TYPE
+// and its values, so a site that switches look keeps every word and photograph and draws them in the new design.
+
+/// A photograph with a headline set over it, a sentence and one thing to do — the top of a page.
+[Block("Hero")]
+public abstract component Hero(
+    [Label("Headline"), MaxLength(80), Sample("New in this week")] string title,
+    [Label("Words under it"), MaxLength(400), Hint("A sentence or two — what is new, what to do.")] Markdown words = "",
+    [Label("Photograph")] Picture photo = "",
+    [Label("A second photograph"), Hint("Beside the first, where the look has room for two.")] Picture second = "",
+    [Label("Button"), MaxLength(30)] string button = "Shop now",
+    [Label("The button goes to"), Hint("A page of the site, like /shop, or an outside address.")] PageLink link = "/",
+    [Label("Ground")] Color ground = Colors.Surface);
